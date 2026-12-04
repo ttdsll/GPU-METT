@@ -1,0 +1,55 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Environment variables and private keys
+.env
+.env.*
+*.pem
+*.key
+
+# Editors
+.vscode/
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Streamlit private configuration
+.streamlit/secrets.toml
+
+# Local research records are retained for reproducibility, outside the app release.
+/R/
+/reports/
+/figures/
+/man/
+/submission_202610/
+/environment.yml
+/setup_linux_gpu.sh
+/run_mett_linux.sh
+/EXPERIMENT_GUIDE.md
+/RESEARCH_PROGRESS_20261002.md
+/RUN_R_PAPER_SEARCH.md
+/VALIDATION_PLAN.md
+/python/*
+!/python/check_install.py
+!/python/km.py
+!/python/mett2_v2.py
+!/python/opres_v2.py
+!/python/streamlit_app.py

@@ -1,0 +1,15 @@
+# Lightweight environment for running the Streamlit application.
+# PyTorch is installed separately by the setup script so that the script can
+# choose a CUDA or CPU build for the user's computer.
+name: mett-app
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - numpy>=2.1,<3
+      # Gamma 생존시간의 역누적분포로 입력 중앙값을 정확히 유지한다.
+      - scipy>=1.14,<2
+      - pandas>=2.2,<3
+      - streamlit==1.66.1

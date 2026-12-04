@@ -1,0 +1,17 @@
+# macOS environment for the local Streamlit application.
+# PyTorch is installed separately by setup_macos.command because the supported
+# version differs between Apple Silicon and legacy Intel Macs.
+name: mett-app
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      # Keep the NumPy 1.x runtime and the Arrow build used for result tables together.
+      - numpy==1.26.4
+      - pyarrow==17.0.0
+      # Gamma 생존시간의 역누적분포를 CPU에서 계산한다.
+      - scipy>=1.12,<2
+      - pandas>=2.2,<3
+      - streamlit==1.66.1

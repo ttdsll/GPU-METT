@@ -1,0 +1,108 @@
+[data-testid="stMarkdownContainer"] p,
+[data-testid="stWidgetLabel"] p {font-size:1.125rem; line-height:1.6;}
+[data-testid="stNumberInput"] input,
+[data-testid="stSelectbox"] input {font-size:1.125rem;}
+
+.block-container {max-width:1120px; padding-top:4.5rem; padding-bottom:2rem;}
+[data-testid="stSidebar"] {border-right:1px solid #e9edf3;}
+h1,h2,h3 {color:#20242c; letter-spacing:-.025em;}
+.app-header {margin:.5rem 0 1.2rem;}
+.app-header h1 {font-size:1.95rem; line-height:1.25; margin:0 0 .35rem; padding:0;}
+
+.app-header p {margin:0; font-size:1rem; color:#596273;}
+[data-testid="stCaptionContainer"] p {font-size:.95rem; line-height:1.55; color:#596273;}
+.section-title {font-size:1.1rem; font-weight:600; line-height:1.4rem; color:#303642; margin-bottom:.45rem;}
+.input-title {font-size:1.35rem; font-weight:600; color:#20242c; margin-bottom:.5rem;}
+.st-key-mett_inputs {background:#f4f6fa; border:1px solid #edf0f5;
+    border-radius:14px; padding:1.1rem 1.25rem;}
+.st-key-mett_inputs [data-testid="stVerticalBlock"] {gap:.65rem;}
+.st-key-mett_inputs [data-testid="stWidgetLabel"] p {font-size:1.05rem;}
+.st-key-mett_distribution [data-testid="stWidgetLabel"] p {font-size:1.1rem; font-weight:600; line-height:1.4;}
+/* 입력칸은 숫자를 읽기 좋은 폭으로 제한하고, 설명은 도움말에 둔다. */
+.st-key-mett_inputs [data-testid="stNumberInputContainer"] {max-width:250px;}
+/* 짧은 입력칸의 라벨·도움말도 함께 줄여 Accrual 열과 맞춘다. */
+.st-key-mett_sample_limit,
+.st-key-mett_weibull_shape,
+.st-key-mett_gamma_shape,
+.st-key-mett_lognormal_sigma {
+    max-width:calc(50% - .5rem);}
+
+[data-testid="stNumberInputContainer"],
+[data-testid="stSelectbox"] div:has(> input[role="combobox"]) {
+    background:#fff !important; border:1px solid #c8d0dd !important;
+    border-radius:8px !important; min-height:2.65rem;
+    transition:border-color .15s ease, box-shadow .15s ease;}
+[data-testid="stNumberInputContainer"] input {background:transparent !important; cursor:text;}
+[data-testid="stNumberInputContainer"] button {background:transparent !important;
+    border-left:1px solid #e5e9f0;}
+[data-testid="stNumberInputContainer"]:not(:has(input:disabled)):hover,
+[data-testid="stSelectbox"] div:has(> input[role="combobox"]):hover {
+    border-color:#8999b4 !important;}
+[data-testid="stNumberInputContainer"]:focus-within,
+[data-testid="stSelectbox"] div:has(> input[role="combobox"]):focus-within {
+    border-color:#4f6ef7 !important; box-shadow:0 0 0 3px rgba(79,110,247,.13);}
+
+[data-testid="stSelectbox"] div:has(> input[role="combobox"]) {cursor:pointer;}
+[data-testid="stSelectbox"] input[role="combobox"] {background:transparent !important;}
+
+.st-key-mett_inputs [data-testid="InputInstructions"] {display:none;}
+
+.st-key-mett_inputs [data-testid="stWidgetLabel"] {
+    height:auto; min-height:0; box-sizing:border-box; align-items:flex-start;}
+.st-key-mett_inputs [data-testid="stWidgetLabel"] p {line-height:1.4rem; margin:0;}
+.st-key-mett_inputs [data-testid="stExpander"] [data-testid="stWidgetLabel"] {height:auto; min-height:0;}
+
+.st-key-mett_results_body {max-width:1000px; margin-inline:auto;}
+.result-summary-row {display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.85fr);
+    gap:1rem; align-items:stretch;}
+.result-card,.outcome-card {background:#f4f6fa;
+    padding:.85rem 1rem; border:1px solid #edf0f5;
+    border-radius:12px; display:flex; flex-direction:column;}
+.result-card h3,.outcome-card h3 {font-size:1.1rem; line-height:1.4;
+    margin:0; padding:0; color:#303642;}
+/* 네 설계값의 칸을 같은 높이로 두어 오른쪽 결과 표와 균형을 맞춘다. */
+.summary-grid {display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
+    grid-template-rows:repeat(2,minmax(0,1fr)); gap:0 .8rem;
+    flex:1; margin-top:.6rem;}
+.summary-item {display:flex; flex-direction:column; border-top:1px solid #e2e7ef;
+    justify-content:center; padding:.35rem 0; min-width:0;}
+.summary-item span {color:#596273; font-size:.95rem; line-height:1.45;}
+.summary-item strong {color:#20242c; font-size:1.3rem; line-height:1.4;
+    font-variant-numeric:tabular-nums; overflow-wrap:anywhere;}
+.outcome-table {width:100%; border-collapse:collapse; margin-top:.6rem;
+    font-size:1rem; font-variant-numeric:tabular-nums; table-layout:fixed; flex:1;}
+.outcome-table th,.outcome-table td {padding:.4rem .3rem; border-bottom:1px solid #d9dfe8;
+    vertical-align:middle;}
+.outcome-table th {text-align:right; color:#465063;}
+.outcome-table th:first-child {text-align:left; font-weight:500; width:40%;}
+.outcome-table td {text-align:right; color:#20242c; font-weight:600; white-space:nowrap;}
+/* 카드 아래 문장을 같은 Trial plan 내용으로 읽을 수 있도록 간격을 좁힌다. */
+.st-key-mett_trial_explanation {padding-top:1rem;}
+.st-key-mett_display_rows {max-width:190px;}
+.empty-state {padding:1rem 1.25rem; margin-top:1rem; border-radius:12px;
+    background:#f4f6fa; font-size:1rem; color:#596273;}
+
+.st-key-mett_search_progress {padding:.25rem 0 1rem; gap:.9rem;}
+/* 실행 표시에는 임상·의약·통계 그림을 순환하고 기본 사람 아이콘은 숨긴다. */
+[data-testid="stStatusWidgetRunningIcon"] {position:relative; width:1.5rem; height:1.5rem;}
+[data-testid="stStatusWidgetRunningIcon"] > * {visibility:hidden;}
+[data-testid="stStatusWidgetRunningIcon"]::before {content:"💊"; position:absolute;
+    inset:0; font-size:1.2rem; line-height:1.5rem; animation:mett-clinical 6s steps(1,end) infinite;}
+@keyframes mett-clinical {0%,100% {content:"💊";} 10% {content:"🧪";}
+    20% {content:"📊";} 30% {content:"🩺";} 40% {content:"💉";}
+    50% {content:"📈";} 60% {content:"🔬";} 70% {content:"🧬";}
+    80% {content:"📉";} 90% {content:"🏥";}}
+@media (prefers-reduced-motion:reduce) {
+    [data-testid="stStatusWidgetRunningIcon"]::before {animation:none;}}
+@media (max-width:640px) {.app-header h1 {font-size:1.6rem;}
+    .block-container {padding-top:4.5rem;}
+    .summary-grid {grid-template-columns:1fr;
+        grid-template-rows:repeat(4,minmax(0,1fr));}
+    .st-key-mett_sample_limit,
+    .st-key-mett_weibull_shape,
+    .st-key-mett_gamma_shape,
+    .st-key-mett_lognormal_sigma {max-width:250px;}}
+/* 좁은 화면에서는 긴 오류율 항목이 눌리기 전에 두 카드를 세로로 놓는다. */
+@media (max-width:900px) {.result-summary-row {grid-template-columns:1fr;}}
+
+.st-key-mett_search_button button {min-height:2.5rem; font-weight:600;}
